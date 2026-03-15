@@ -1,0 +1,10 @@
+{
+  "name": "zoho-mail",
+  "version": "0.1.0",
+  "description": "Full Zoho Mail integration — read inbox, send emails, search, create drafts, manage folders/labels, handle threads, and more. Works with any Zoho Mail account via the REST API.",
+  "author": {
+    "name": "Rag Sagar"
+  },
+  "keywords": ["zoho", "email", "mail", "inbox", "zoho-mail"],
+  "license": "MIT"
+}
